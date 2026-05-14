@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;   
+}
+
+.sidebar {
+    background-color: green;
+    width: 220px;
+    min-width: 220px;
+    height: 100vh;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 12px;
+}
+
+.menu h2 {
+    color: aliceblue;
+}
+
+.menu a {
+    margin-top: 12px;
+    background-color: aliceblue;
+    border-radius: 4px;
+    width: 180px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    color: green;
+    padding: 12px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: rgb(179, 185, 191);
+    color: rgb(1, 78, 1);
+}
+
+.sb-bawah {
+    width: 100%;
+    text-align: center;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.sb-bawah a {
+    margin-top: 12px;
+    background-color: aliceblue;
+    border-radius: 6px;
+    padding: 8px;
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sb-bawah a:hover {
+    background-color: rgb(179, 185, 191);
+    color: rgb(1, 78, 1);
+}
+
+.form {
+    flex-grow: 1;    /* Memaksa konten mengisi sisa layar */
+    padding: 20px;   /* Memberi jarak teks agar tidak nempel sidebar */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Pastikan konten mulai dari kiri, bukan tengah */
+}
+
+.form-content {
+    flex-grow: 1;    
+    padding: 20px;   
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: flex-start; 
+}
+
+.form-isi {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-isi form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+

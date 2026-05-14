@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    padding: 20px;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.297);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 8px;
+    gap: 12px;
+}
+
+.atas-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.logoimg {
+    width: 80;
+}
+
+.form-container h2 {
+    text-align: center;
+}
+
+.form-isi {
+    margin-top: 8px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-isi p {
+    text-align: center;
+}
+
+.form-isi form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-isi input[type="text"] {
+    display: inline-block;
+    width: 100%;
+    border-radius: 8px;
+    padding: 12px 12px;
+    border: 1px solid black;
+}
+
+.form-isi input[type="submit"] {
+    background-color: blue;
+    color: aliceblue;
+    font-weight: bold;
+    width: 100%;
+    padding: 8px 8px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: 1px solid black;
+    transition: 0.3s;
+}
+
+.form-isi input[type="submit"]:hover {
+    background-color: rgb(15, 15, 117);
+    color: rgb(183, 190, 196);
+}
+
+.form-bawah {
+    width: 100%;
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-bawah a {
+    background-color: green;
+    color: aliceblue;
+    text-decoration: none;
+    padding: 8px 8px;
+    font-weight: bold;
+    font-size: 12px;
+    border-radius: 4px;
+    transform: 0.3s;
+}
+
+.form-bawah a:hover {
+    background-color: rgb(1, 77, 1);
+    color: rgb(176, 181, 185);
+}
